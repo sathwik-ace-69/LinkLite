@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # LinkLite – URL Shortener & Analytics API
 
 LinkLite is a URL shortener backend built using Node.js, Express.js, and PostgreSQL. It allows users to create short links, redirect to original URLs, and track link visits through basic analytics.
@@ -112,3 +113,6 @@ All API endpoints were tested using Postman.
 
 Developed as a backend development project to practice REST APIs, authentication, database management, and server-side development.
 # linklite
+=======
+# LinkLite
+>>>>>>> origin/main
