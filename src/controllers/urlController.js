@@ -40,7 +40,7 @@ const createShortUrl = async (req, res) => {
 
         res.status(201).json({
             message: "Short URL created successfully",
-            short_url: `${(process.env.PUBLIC_BASE_URL || "http://localhost:3000").replace(/\\/$/, "")}/${shortCode}`,
+            short_url: `${process.env.PUBLIC_BASE_URL || "http://localhost:3000"}/${shortCode}`,
             data: result.rows[0]
         });
 
