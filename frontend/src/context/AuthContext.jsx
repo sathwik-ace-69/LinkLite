@@ -1,6 +1,16 @@
 import React, { createContext, useContext, useState } from "react";
 import api from "../api/client";
 
+// Clear old authentication sessions once after this update
+const SESSION_VERSION = "2";
+
+if (localStorage.getItem("linklite_session_version") !== SESSION_VERSION) {
+    localStorage.removeItem("linklite_token");
+    localStorage.removeItem("linklite_user");
+
+    localStorage.setItem("linklite_session_version", SESSION_VERSION);
+}
+
 const AuthContext = createContext(null);
 export function AuthProvider({ children }) {
   const [token, setToken] = useState(() => localStorage.getItem("linklite_token"));
