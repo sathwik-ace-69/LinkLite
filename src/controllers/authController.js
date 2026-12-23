@@ -38,6 +38,13 @@ const register = async (req, res) => {
         });
 
     } catch (error) {
+        console.error("Authentication error:", {
+            name: error.name,
+            message: error.message,
+            code: error.code,
+            detail: error.detail,
+            constraint: error.constraint
+        });
         res.status(500).json({ message: "Server error" });
     }
 };
@@ -89,6 +96,13 @@ const login = async (req, res) => {
         });
 
     } catch (error) {
+        console.error("Authentication error:", {
+            name: error.name,
+            message: error.message,
+            code: error.code,
+            detail: error.detail,
+            constraint: error.constraint
+        });
         res.status(500).json({ message: "Server error" });
     }
 };
